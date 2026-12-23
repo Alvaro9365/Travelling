@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:15:19Z",
+  "generated_at": "2026-12-23T16:59:17Z",
   "totals": {
     "searches": 1,
     "active_searches": 1,
@@ -190,6 +190,31 @@
     }
   ],
   "recent_runs": [
+    {
+      "started_at": "2026-12-23T16:59:16Z",
+      "finished_at": "2026-12-23T16:59:17Z",
+      "duration_seconds": 0.9,
+      "totals": {
+        "searches": 1,
+        "offers_returned": 0,
+        "offers_kept": 0,
+        "notifications": 0,
+        "provider_errors": 0,
+        "failed_searches": 0
+      },
+      "searches": [
+        {
+          "search_id": "ejemplo-lisboa-paris-roma",
+          "search_name": "Escapada — Lisboa, París o Roma",
+          "offers_returned": 0,
+          "offers_kept": 0,
+          "provider_errors": 0,
+          "notifications_fired": 0,
+          "min_price": null,
+          "error": null
+        }
+      ]
+    },
     {
       "started_at": "2026-12-23T08:15:18Z",
       "finished_at": "2026-12-23T08:15:19Z",
@@ -894,31 +919,6 @@
       "started_at": "2026-12-16T01:51:10Z",
       "finished_at": "2026-12-16T01:51:12Z",
       "duration_seconds": 2.3,
-      "totals": {
-        "searches": 1,
-        "offers_returned": 0,
-        "offers_kept": 0,
-        "notifications": 0,
-        "provider_errors": 0,
-        "failed_searches": 0
-      },
-      "searches": [
-        {
-          "search_id": "ejemplo-lisboa-paris-roma",
-          "search_name": "Escapada — Lisboa, París o Roma",
-          "offers_returned": 0,
-          "offers_kept": 0,
-          "provider_errors": 0,
-          "notifications_fired": 0,
-          "min_price": null,
-          "error": null
-        }
-      ]
-    },
-    {
-      "started_at": "2026-12-15T04:24:33Z",
-      "finished_at": "2026-12-15T04:24:34Z",
-      "duration_seconds": 0.4,
       "totals": {
         "searches": 1,
         "offers_returned": 0,
